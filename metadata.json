@@ -1,0 +1,5 @@
+{
+  "name": "KGFILEWALA 1440",
+  "description": "A web application for browsing and downloading digital files like firmware, flash tools, and more, using a points-based wallet system. Users can register, manage their profile, purchase points, and unlock download links.",
+  "requestFramePermissions": []
+}
